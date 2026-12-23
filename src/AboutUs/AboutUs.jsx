@@ -18,21 +18,21 @@ const AboutUs = () => {
                     </div>
                 </div>
             </div>
-            <div className="grid grid-cols-2 gap-4 bg-mist-950 p-5 text-center font-Times New Roman md:grid-cols-4 md:justify-items-center">
+            <div className="grid grid-cols-2 gap-4 bg-mist-950 p-15 text-center font-Times New Roman md:grid-cols-4 md:justify-items-center">
 
-                <div className="h-25 w-full rounded-2xl border-white shadow-2xl">
+                <div className="h-28 w-75 bg-gray-800 rounded-2xl border-1 border-gray-600 pt-4.5 hover:-translate-y-2">
                     <h2 className="text-4xl font-bold text-orange-700">10+</h2>
                     <p className="text-white">Years of Excellence</p>
                 </div>
-                <div>
+                <div className="h-28 w-75 bg-gray-800 rounded-2xl border-1 border-gray-600 pt-4.5 hover:-translate-y-2">
                     <h2 className="text-4xl font-bold text-orange-700">10,000</h2>
                     <p className="text-white">Happy Customers</p>
                 </div>
-                <div className="h-25 w-full bg-amber-400">
+                <div className="h-28 w-75 bg-gray-800 rounded-2xl border-1 border-gray-600 pt-4.5 hover:-translate-y-2">
                     <h2 className="text-orange-700 font-bold text-4xl">100%</h2>
                     <p className="text-white">Satisfaction Rate</p>
                 </div>
-                <div className="h-25 w-full bg-amber-400">
+                <div className="h-28 w-75 bg-gray-800 rounded-2xl border-1 border-gray-600 pt-4.5 hover:-translate-y-2">
                     <h2 className="text-orange-700 font-bold text-4xl">10+</h2>
                     <p className="text-white">Services Offered</p>
                 </div>

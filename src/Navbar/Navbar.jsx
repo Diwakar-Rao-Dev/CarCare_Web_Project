@@ -17,7 +17,7 @@ const Navbar = () => {
 
             </ul>
         </nav>   
-            <button className="text-white border-orange-500 h-10 w-35 hover:bg-orange-500">+91 9999955555</button>
+            <button className="text-white border-orange-500 h-8 w-35 border-1 hover:bg-orange-500 rounded">+91 9999955555</button>
     </header>    
     </>
   )
